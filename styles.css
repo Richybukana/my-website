@@ -1,0 +1,106 @@
+   header {
+        background-color: purple;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        width: 100%;
+        margin: auto;
+        padding: 5px 0;
+      }
+
+      h2 {
+        margin-top: -20px;
+      }
+
+      h3 {
+        margin-top: -15px;
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: black;
+        padding: 10px 20px;
+        width: 100%;
+        margin: auto;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 30px;
+        margin: 0;
+        padding: 0;
+        color: antiquewhite;
+      }
+
+      nav ul li h3,
+      h3 a {
+        margin: 0;
+        cursor: pointer;
+        color: antiquewhite;
+        text-decoration: none;
+        display: block;
+        vertical-align: middle;
+      }
+
+      main img {
+        display: block;
+        width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 10px;
+        border-radius: 10px;
+      }
+
+      p {
+        margin-left: 0;
+        padding-right: 0px;
+      }
+
+      footer {
+        background-color: purple;
+        justify-content: center;
+        text-align: center;
+        color: white;
+        width: 100%;
+        margin: auto;
+        padding: 10px 5;
+      }
+
+      footer p {
+        margin-top: 0px;
+        margin-bottom: -1px;
+      }
+
+      form {
+background-color: aqua;
+     margin: auto;
+     align-items: center;
+     width: 600px;
+  padding: 20px;
+  border-radius: 15px;
+  border-style: solid;
+  border-color: blue;
+border-width: 40px 3px 3px 3px;
+      }
+    form h1 { text-align: center;}
+
+    form label { font-family: 'Times New Roman', Times, serif; font-weight: bold; }
+  
+    form input { width: 400px; height: 30px; margin-top: -30px;}
+
+    form select {
+      width: 410px; height: 40px; margin-top: -30px;}
+   button {
+      background-color: blue;
+      border-radius: 5px;
+      width: 150px;
+      height: 30px;
+      margin: auto;
+      color: white;
+      font-weight: bolder;
+    }
+
+    
